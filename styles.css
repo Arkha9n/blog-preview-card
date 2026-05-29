@@ -1,0 +1,38 @@
+@layer global {
+    /* figtree-500 - latin */
+    @font-face {
+        font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+        font-family: 'Figtree';
+        font-style: normal;
+        font-weight: 500;
+        src: url('assets/fonts/figtree-v9-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+    }
+    /* figtree-800 - latin */
+    @font-face {
+        font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+        font-family: 'Figtree';
+        font-style: normal;
+        font-weight: 800;
+        src: url('assets/fonts/figtree-v9-latin-800.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+    }
+
+
+    :root {
+        /* FONTS */
+        --fs-12: cal(12 / 16 * 1rem);
+        --fs-14: cal(14 / 16 * 1rem);
+        --fs-16: cal(16 / 16 * 1rem);
+        --fs-20: cal(20 / 16 * 1rem);
+        --fs-24: cal(24 / 16 * 1rem);
+        
+        /* COLORS */
+        --main-bg: hsl(47, 88%, 63%);
+        --card-bg: hsl(0, 0%, 100%);
+        --card-border: hsl(0, 0%, 7%);
+        --dark-gray-text: hsl(0, 0%, 7%);
+        --gray-text: hsl(0, 0%, 42%);
+    }
+
+}
+
+@layer components {}
